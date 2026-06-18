@@ -108,4 +108,8 @@ Set environment variables:
 ```bash
 VERIFY_TOKEN=your_verify_token
 ACCESS_TOKEN=your_meta_access_token
-PHONE_NUMBER_ID=your_phone_number
+PHONE_NUMBER_ID=0732725395
+
+
+
+
